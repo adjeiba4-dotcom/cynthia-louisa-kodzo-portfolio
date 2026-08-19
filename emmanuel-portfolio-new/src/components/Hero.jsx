@@ -1,62 +1,65 @@
-import profilePic from "../assets/emmanuel.jpg";
-import { FaLinkedin, FaGithub, FaEnvelope } from "react-icons/fa";
+import profilePic from "../assets/cynthia.jpg";
+import { FaEnvelope, FaPhone, FaWhatsapp } from "react-icons/fa";
 
 function Hero() {
   return (
-   <section className="hero" id="home">
+    <section className="hero" id="home">
       <div className="hero-text">
-        <h1>Emmanuel Adjei Baffour</h1>
+        <h1>Cynthia Louisa Kodzo</h1>
 
-<h3>Junior Data Analyst</h3>
+        <h3>Registered Nurse</h3>
 
-<h4 className="subtitle">
-  Power BI • SQL • Excel • Business Intelligence
-</h4>
+        <h4 className="subtitle">
+        Patient Care • Clinical Practice • Professional Development
+        </h4>
 
-<p>
-  I am a Junior Data Analyst with a background in Accounting and
-  Operations Management. I build interactive Power BI dashboards,
-  analyze data using Excel and SQL, and help organizations make
-  smarter, data-driven decisions.
-</p>
+        <p>
+          I am a dedicated and intentional nursing professional committed to
+          providing compassionate patient care, maintaining professional
+          standards, and continuously developing my clinical and professional
+          skills.
+        </p>
+
         <div className="hero-buttons">
-          <a
-  href="/files/Emmanuel_Adjei_Baffour_CV.pdf"
-  download
-  className="download-btn"
->
-  Download CV
-</a>
           <a href="#contact" className="contact-btn">
-  Contact Me
-</a>
+            Contact Me
+          </a>
+
+          <a
+            href="https://wa.me/233599554510"
+            target="_blank"
+            rel="noreferrer"
+            className="download-btn"
+          >
+            WhatsApp
+          </a>
         </div>
 
         <div className="social-icons">
-          <a
-            href="https://www.linkedin.com/in/emmanuel-adjeibaffour/"
-            target="_blank"
-            rel="noreferrer"
-          >
-            <FaLinkedin />
+          <a href="tel:+233599554510" aria-label="Call Cynthia">
+            <FaPhone />
           </a>
 
           <a
-            href="https://github.com/adjeiba4-dotcom"
+            href="https://wa.me/233599554510"
             target="_blank"
             rel="noreferrer"
+            aria-label="WhatsApp Cynthia"
           >
-            <FaGithub />
+            <FaWhatsapp />
           </a>
 
-          <a href="mailto:adjeiba4@gmail.com">
+          <a
+            href="mailto:agbavorcynthia37@gmail.com"
+            aria-label="Email Cynthia"
+          >
             <FaEnvelope />
           </a>
         </div>
       </div>
 
       <div className="hero-image">
-        <img src={profilePic} alt="Emmanuel Adjei Baffour" />
+        <img src={profilePic} alt="Cynthia L. Kodzo" />
       </div>
     </section>
   );

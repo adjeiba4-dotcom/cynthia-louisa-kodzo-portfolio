@@ -1,33 +1,26 @@
 function Certifications() {
-
-  const certs = [
+  const certifications = [
     {
-      title: "Google Data Analytics Professional Certificate",
-      issuer: "Google / Coursera",
+      title: "Registered Nurse",
+      description:
+        "Registered Nurse with professional nursing education, clinical exposure, and practical experience in healthcare delivery."
     },
     {
-      title: "ALX Data Analytics Programme",
-      issuer: "ALX Africa",
-    },
-    {
-      title: "AI Literacy for Productivity",
-      issuer: "ALX Africa",
-    },
-    {
-      title: "Institute of Chartered Accountants, Ghana (ICAG) – Level II",
-      issuer: "ICAG",
-    },
+      title: "Microsoft Excel Certificate",
+      description:
+        "Certificate in Microsoft Excel, supporting digital organization, documentation, data handling, and administrative tasks."
+    }
   ];
 
   return (
     <section className="certifications" id="certifications">
-      <h2>Certifications</h2>
+      <h2>Certifications & Professional Credentials</h2>
 
       <div className="cert-grid">
-        {certs.map((cert) => (
-          <div className="cert-card" key={cert.title}>
-            <h3>🏆 {cert.title}</h3>
-            <p>{cert.issuer}</p>
+        {certifications.map((certification) => (
+          <div className="cert-card" key={certification.title}>
+            <h3>{certification.title}</h3>
+            <p>{certification.description}</p>
           </div>
         ))}
       </div>

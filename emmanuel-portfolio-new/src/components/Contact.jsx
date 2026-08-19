@@ -1,58 +1,43 @@
-import { FaEnvelope, FaLinkedin, FaGithub, FaMapMarkerAlt } from "react-icons/fa";
-
 function Contact() {
   return (
     <section className="contact" id="contact">
-
       <h2>Contact Me</h2>
 
       <p className="contact-text">
-        I'm open to Data Analyst, Business Intelligence, Accounting, and
-        Operations Management opportunities. Feel free to reach out.
+        I am open to legitimate nursing employment opportunities, professional
+        collaborations, and other legitimate business opportunities. Please
+        feel free to contact me through any of the channels below.
       </p>
 
       <div className="contact-grid">
+        <div className="contact-card">
+          <div className="contact-icon">📞</div>
+          <h3>Phone</h3>
+          <a href="tel:+233599554510">
+            +233 599 554 510
+          </a>
+        </div>
 
         <div className="contact-card">
-          <FaEnvelope className="contact-icon" />
+          <div className="contact-icon">💬</div>
+          <h3>WhatsApp</h3>
+          <a
+            href="https://wa.me/233599554510"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Chat on WhatsApp
+          </a>
+        </div>
+
+        <div className="contact-card">
+          <div className="contact-icon">✉️</div>
           <h3>Email</h3>
-          <a href="mailto:adjeiba4@gmail.com">
-            adjeiba4@gmail.com
+          <a href="mailto:agbavorcynthia37@gmail.com">
+            agbavorcynthia37@gmail.com
           </a>
         </div>
-
-        <div className="contact-card">
-          <FaLinkedin className="contact-icon" />
-          <h3>LinkedIn</h3>
-          <a
-            href="https://www.linkedin.com/in/emmanuel-adjeibaffour/"
-            target="_blank"
-            rel="noreferrer"
-          >
-            View Profile
-          </a>
-        </div>
-
-        <div className="contact-card">
-          <FaGithub className="contact-icon" />
-          <h3>GitHub</h3>
-          <a
-            href="https://github.com/adjeiba4-dotcom"
-            target="_blank"
-            rel="noreferrer"
-          >
-            Visit GitHub
-          </a>
-        </div>
-
-        <div className="contact-card">
-          <FaMapMarkerAlt className="contact-icon" />
-          <h3>Location</h3>
-          <p>Ghana</p>
-        </div>
-
       </div>
-
     </section>
   );
 }

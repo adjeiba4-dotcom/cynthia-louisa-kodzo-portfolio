@@ -1,67 +1,71 @@
-import fuelDashboard from "../assets/fuel-dashboard.png";
-import financialDashboard from "../assets/financial-dashboard.png";
-import inventoryDashboard from "../assets/inventory-dashboard.png";
-import bankingDashboard from "../assets/banking-dashboard.png";
-
 function Projects() {
-  const projects = [
-    {
-      image: fuelDashboard,
-      title: "Fuel Station Operations Dashboard",
-      description:
-        "Interactive Power BI dashboard for monitoring fuel sales, revenue, operational KPIs and business performance.",
-      tech: "Power BI • Excel • DAX",
-    },
-    {
-      image: financialDashboard,
-      title: "Financial Performance Dashboard",
-      description:
-        "Comprehensive financial reporting dashboard analyzing revenue, expenses and profitability.",
-      tech: "Power BI • Excel",
-    },
-    {
-      image: inventoryDashboard,
-      title: "Inventory & Tank Variance Dashboard",
-      description:
-        "Tracks inventory movement, deliveries, stock reconciliation and tank variance.",
-      tech: "Power BI • Excel",
-    },
-    {
-      image: bankingDashboard,
-      title: "Cashflow, Banking & Credit Dashboard",
-      description:
-        "Dashboard for monitoring banking performance, customer credit and cashflow reconciliation.",
-      tech: "Power BI • Excel",
-    },
-  ];
-
   return (
-    <section className="projects" id="projects">
-      <h2 className="section-title">Projects</h2>
+    <section className="projects" id="education">
+      <h2 className="section-title">Education & Certifications</h2>
 
       <div className="projects-grid">
-        {projects.map((project, index) => (
-          <div className="project-card" key={index}>
-            <img
-              src={project.image}
-              alt={project.title}
-              className="project-image"
-            />
+        <div className="project-card">
+          <div className="project-content">
+            <h3>College of Nursing and Midwifery, Keta</h3>
 
-            <div className="project-content">
-              <h3>{project.title}</h3>
+            <p>
+              Professional nursing education and training that prepared me
+              for clinical practice and a career in patient-centered
+              healthcare.
+            </p>
 
-              <p>{project.description}</p>
-
-              <div className="project-tech">{project.tech}</div>
-
-              <div className="project-buttons">
-                <button>View Project</button>
-                <button>GitHub</button>
-              </div>
+            <div className="project-tech">
+              Nursing Education • Clinical Training
             </div>
           </div>
-        ))}
+        </div>
+
+        <div className="project-card">
+          <div className="project-content">
+            <h3>Dzosec</h3>
+
+            <p>
+              Completed secondary education at Dzosec, providing the
+              educational foundation for further professional training.
+            </p>
+
+            <div className="project-tech">
+              Secondary Education
+            </div>
+          </div>
+        </div>
+
+        <div className="project-card">
+          <div className="project-content">
+            <h3>Microsoft Excel Certificate</h3>
+
+            <p>
+              Certified in Microsoft Excel, with additional digital skills
+              that support organization, documentation, data handling, and
+              professional administrative work.
+            </p>
+
+            <div className="project-tech">
+              Microsoft Excel • Digital Skills
+            </div>
+          </div>
+        </div>
+
+        <div className="project-card">
+          <div className="project-content">
+            <h3>Registered Nurse</h3>
+
+            <p>
+              Registered Nurse with practical professional experience and a
+              commitment to compassionate patient care, professional
+              standards, and continuous development.
+            </p>
+
+            <div className="project-tech">
+              Nursing • Patient Care • Professional Practice
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   );

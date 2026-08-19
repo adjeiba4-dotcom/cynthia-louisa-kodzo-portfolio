@@ -1,51 +1,52 @@
 function About() {
   return (
     <section className="about" id="about">
-
       <div className="about-content">
-
         <h2>About Me</h2>
 
         <p>
-          I am an Accounting graduate and Junior Data Analyst with a passion
-          for turning raw data into meaningful business insights. I have
-          practical experience in financial management, operations, Power BI,
-          Excel, SQL, and business intelligence.
-          
-  I currently serve as a Filling Station Manager at GASO Petroleum,
-  where I oversee daily operations, financial reporting, inventory
-  management, and performance analysis. Alongside my professional role,
-  I continue to expand my expertise in Power BI, SQL, Excel, React,
-  and modern data analytics.
-</p>
+          I am Cynthia Louisa Kodzo, a dedicated and intentional Registered
+          Nurse committed to compassionate patient care, professionalism,
+          continuous learning, and purposeful service.
+        </p>
+
+        <p>
+          I am a native of Sokode Lokoe in Ho. I had my secondary education
+          at Dzosec and later pursued my nursing education at the College of
+          Nursing and Midwifery, Keta. I currently work at St. Anthony
+          Hospital, Dzodze, where I continue to develop my professional
+          experience and contribute to patient care.
+        </p>
+
+        <p>
+          I also gained valuable practical experience through one year of
+          volunteer service at Ho Regional Hospital. I value accountability,
+          respectful communication, teamwork, and environments where people
+          are intentional about their responsibilities and professional
+          growth.
+        </p>
 
         <div className="about-cards">
-
           <div className="card">
             <h3>🎓 Education</h3>
-            <p>BBA Accounting</p>
-            <p>Valley View University</p>
+            <p>Dzosec</p>
+            <p>College of Nursing and Midwifery, Keta</p>
           </div>
 
           <div className="card">
-            <h3>📊 Certifications</h3>
-            <p>Google Data Analytics</p>
-            <p>ALX Data Analytics</p>
-            <p>ICAG Level II</p>
+            <h3>🏥 Clinical Experience</h3>
+            <p>St. Anthony Hospital, Dzodze</p>
+            <p>Ho Regional Hospital — Volunteer Experience</p>
           </div>
 
           <div className="card">
-            <h3>💼 Experience</h3>
-
-<p>5+ Years Operations Management</p>
-<p>Financial Reporting & Accounting</p>
-<p>Power BI Dashboard Development</p>
+            <h3>📊 Additional Skills</h3>
+            <p>Microsoft Excel Certificate</p>
+            <p>Professional Communication</p>
+            <p>Teamwork & Accountability</p>
           </div>
-
         </div>
-
       </div>
-
     </section>
   );
 }

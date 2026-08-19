@@ -1,35 +1,37 @@
 function Experience() {
   const experiences = [
     {
-      period: "2021 – Present",
-      title: "Filling Station Manager",
-      company: "GASO Petroleum Ltd",
+      period: "Current",
+      title: "Registered Nurse",
+      company: "St. Anthony Hospital, Dzodze",
       description:
-        "Lead daily station operations, manage staff, oversee fuel inventory, monitor stock reconciliation, prepare financial reports, and improve operational performance.",
+        "Currently working as a Registered Nurse at St. Anthony Hospital, Dzodze, contributing to patient care and professional healthcare delivery."
     },
     {
-      period: "2025 – Present",
-      title: "Junior Data Analyst",
-      company: "Personal Data Analytics Portfolio",
+      period: "1 Year",
+      title: "Volunteer Nurse",
+      company: "Ho Regional Hospital",
       description:
-        "Develop interactive Power BI dashboards, analyze data with Excel and SQL, and create business intelligence reports to support decision-making.",
-    },
-    {
-      period: "2020",
-      title: "Bachelor of Business Administration (Accounting)",
-      company: "Valley View University",
-      description:
-        "Graduated with a strong foundation in accounting, finance, auditing, and business management.",
-    },
+        "Gained one year of practical experience through volunteer service at Ho Regional Hospital, developing valuable exposure to the hospital environment, patient care, teamwork, and professional nursing practice."
+    }
   ];
 
   return (
     <section className="experience" id="experience">
       <h2>Professional Experience</h2>
 
+      <p className="section-intro">
+        My professional journey combines nursing education, clinical
+        experience, volunteer service, and a commitment to continuous
+        professional growth.
+      </p>
+
       <div className="timeline">
         {experiences.map((exp) => (
-          <div className="timeline-item" key={exp.title}>
+          <div
+            className="timeline-item"
+            key={`${exp.title}-${exp.company}`}
+          >
             <div className="timeline-date">
               {exp.period}
             </div>
